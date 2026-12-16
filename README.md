@@ -15,8 +15,8 @@ It performs data cleaning, flight analysis and mission-rule checks to identify u
 ```text
 Drone-Mission-Analyzer/
 │
-├── cleaning.py
-├── flight_analysis.py
+├── CSV_Cleaning.py
+├── drone_flight_analysis.py
 ├── MW_flight_log_assignment.csv
 ├── MW mission plan.json
 ├── Drone_Data_cleaned.csv
