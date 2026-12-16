@@ -84,23 +84,6 @@ Then run the flight-analysis script:
 python flight_analysis.py
 ```
 
-The analysis results and mission summary will be displayed in the terminal.
 
-## Output
 
-The program produces findings related to:
-- Data quality issues.
-- Flight duration and performance.
-- Altitude and speed violations.
-- Battery observations.
-- Geofence and waypoint checks.
-- No-fly zone proximity.
-- Overall mission safety assessment.
 
-## AI Tools Used
-
-ChatGPT was used to understand assignment requirements, learn Python concepts, troubleshoot errors and receive guidance during implementation. The code was reviewed, adapted and tested locally.
-
-## Project Objective
-
-The objective is to analyse drone telemetry, identify data-quality problems and determine whether the actual flight complied with the predefined mission plan.
